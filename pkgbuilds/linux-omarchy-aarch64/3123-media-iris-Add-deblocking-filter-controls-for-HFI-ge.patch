@@ -285,9 +285,10 @@ diff --git a/drivers/media/platform/qcom/iris/iris_hfi_gen2_defines.h b/drivers/
 index e89ed4075526..04e5429328eb 100644
 --- a/drivers/media/platform/qcom/iris/iris_hfi_gen2_defines.h
 +++ b/drivers/media/platform/qcom/iris/iris_hfi_gen2_defines.h
-@@ -57,6 +57,14 @@
+@@ -57,7 +57,15 @@
  #define HFI_PROP_BUFFER_FW_MIN_OUTPUT_COUNT	0x03000124
  #define HFI_PROP_PIC_ORDER_CNT_TYPE		0x03000128
+ #define HFI_PROP_CORE_ID			0x030001a9
  
 +enum hfi_deblock_mode {
 +	HFI_DEBLOCK_ALL_BOUNDARY			= 0x0,

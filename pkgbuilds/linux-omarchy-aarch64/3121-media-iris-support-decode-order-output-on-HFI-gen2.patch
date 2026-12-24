@@ -81,38 +81,6 @@ index 3b8fbefb8b93..182b2a6b6de7 100644
  	{
  		.cap_id = PROFILE_H264,
  		.min = V4L2_MPEG_VIDEO_H264_PROFILE_BASELINE,
-@@ -1785,6 +1801,7 @@ static const struct platform_inst_fw_cap inst_fw_cap_sm8550_enc[] = {
- };
- 
- static const u32 sm8550_vdec_input_config_params_default[] = {
-+	HFI_PROP_DECODE_ORDER_OUTPUT,
- 	HFI_PROP_BITSTREAM_RESOLUTION,
- 	HFI_PROP_CROP_OFFSETS,
- 	HFI_PROP_LUMA_CHROMA_BIT_DEPTH,
-@@ -1797,6 +1814,7 @@ static const u32 sm8550_vdec_input_config_params_default[] = {
- };
- 
- static const u32 sm8550_vdec_input_config_param_hevc[] = {
-+	HFI_PROP_DECODE_ORDER_OUTPUT,
- 	HFI_PROP_BITSTREAM_RESOLUTION,
- 	HFI_PROP_CROP_OFFSETS,
- 	HFI_PROP_LUMA_CHROMA_BIT_DEPTH,
-@@ -1808,6 +1826,7 @@ static const u32 sm8550_vdec_input_config_param_hevc[] = {
- };
- 
- static const u32 sm8550_vdec_input_config_param_vp9[] = {
-+	HFI_PROP_DECODE_ORDER_OUTPUT,
- 	HFI_PROP_BITSTREAM_RESOLUTION,
- 	HFI_PROP_CROP_OFFSETS,
- 	HFI_PROP_LUMA_CHROMA_BIT_DEPTH,
-@@ -1817,6 +1836,7 @@ static const u32 sm8550_vdec_input_config_param_vp9[] = {
- };
- 
- static const u32 sm8550_vdec_input_config_param_av1[] = {
-+	HFI_PROP_DECODE_ORDER_OUTPUT,
- 	HFI_PROP_BITSTREAM_RESOLUTION,
- 	HFI_PROP_CROP_OFFSETS,
- 	HFI_PROP_LUMA_CHROMA_BIT_DEPTH,
 diff --git a/drivers/media/platform/qcom/iris/iris_hfi_gen2_command.c b/drivers/media/platform/qcom/iris/iris_hfi_gen2_command.c
 index 7038f83c3aeb..1d596b1c7b1b 100644
 --- a/drivers/media/platform/qcom/iris/iris_hfi_gen2_command.c
